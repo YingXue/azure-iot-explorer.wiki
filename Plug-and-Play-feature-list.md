@@ -6,9 +6,9 @@
        ❌ Resolve company model
        🚫 Resolove from connected device is no longer supported
     ✔️ Configure the order to resolve models
-    ✔️ Render model definition retrieved in readonly editor
 
 ### Model data visualization
+    ✔️ Render model definition retrieved in readonly editor
     ✔️ Render the list of components a PnP device implements
     ✔️ Render the list of readonly properties, writable properties, commands
     ✔️ Render forms for writable properties, commands
