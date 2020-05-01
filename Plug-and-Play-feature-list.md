@@ -4,7 +4,7 @@
     ✔️ Resolve model definition from model repo
        ✔️ Resolve public model
        ❌ Resolve company model
-    🚫 Resolove from connected device is no longer supported
+    🚫 Resolve from connected device is no longer supported
     ✔️ Configure the order to resolve models
 
 ### Model data visualization
