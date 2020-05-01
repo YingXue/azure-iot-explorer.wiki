@@ -21,10 +21,15 @@
 
 ### Device interaction <br>
     ✔️ Render model id (the root interface a pnp device implements)
-    ✔️ Populate property (readonly and writable) list with digital twin data (value validation is in place)
+    ✔️ Populate property (readonly and writable) list with digital twin data
+        ✔️ Value validation
     ✔️ Update writable property
+        ✔️ Value validation
+        ✔️ User friendly form
+        ✔️ Copyable json patch data
         ✔️ Show writable property sync status
     ✔️ Invoke command
+        ✔️ User friendly form
     ✔️ View telemetry
            ✔️ Show PnP telemetry enriched with model definition and validation
            ✔️ Show raw PnP telemetry
