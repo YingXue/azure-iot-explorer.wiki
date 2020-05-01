@@ -9,7 +9,7 @@
     ✔️ Render model definition retrieved in readonly editor
 
 ### Model data visualization
-    ✔️ Render the list of components a PnP device implements with it's corresponding interface id
+    ✔️ Render the list of components a PnP device implements
     ✔️ Render the list of readonly properties, writable properties, commands
     ✔️ Render forms for writable properties, commands
         ✔️ Support simple types
@@ -29,6 +29,7 @@
            ✔️ Show PnP telemetry enriched with model definition and validation
            ✔️ Show raw PnP telemetry
            ✔️ Retrieve telemetry from hub's default event hub endpoint
-           ❌ Retrieve telemetry from custom endpoint (Only custom event hub is supported in generic telemetry tab not in PnP)
+           ❌ Retrieve telemetry from custom endpoint
+               Only custom event hub is supported in generic telemetry tab not in PnP
 
 
